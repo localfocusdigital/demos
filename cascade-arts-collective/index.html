@@ -3,92 +3,129 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Cascade Arts Collective</title>
+  <title>Cascade Arts Collective | Local art in local spaces</title>
   <meta name="description" content="Connecting local artists with local businesses to display their work.">
+  <link rel="canonical" href="https://localfocusdigital.github.io/demos/cascade-arts-collective/">
+  <meta name="theme-color" content="#8F2D56">
+  <meta name="color-scheme" content="light only">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Cascade Arts Collective">
   <meta property="og:title" content="Cascade Arts Collective">
   <meta property="og:description" content="Connecting local artists with local businesses to display their work.">
-  <meta property="og:type" content="website">
-  <meta property="og:image" content="images/card.jpg">
+  <meta property="og:url" content="https://localfocusdigital.github.io/demos/cascade-arts-collective/">
+  <meta property="og:image" content="https://localfocusdigital.github.io/demos/cascade-arts-collective/images/card.jpg">
+  <meta property="og:image:width" content="1008">
+  <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="color-scheme" content="light only">
+
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@200;300&family=Young+Serif&family=Instrument+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@300;400&family=Young+Serif&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Cascade Arts Collective",
+    "description": "Connecting local artists with local businesses to display their work.",
+    "email": "hello@cascadeartscollective.com",
+    "url": "https://localfocusdigital.github.io/demos/cascade-arts-collective/"
+  }
+  </script>
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
 
-  <header class="nav">
+  <header class="nav" id="nav">
     <div class="wrap nav-inner">
-      <a class="brand" href="#top">Cascade Arts Collective</a>
-      <ul class="nav-links">
-        <li><a href="#our-vision">Our vision</a></li>
-        <li><a href="#contact-us">Contact us</a></li>
-      </ul>
+      <a class="brand" href="#top" aria-label="Cascade Arts Collective, back to top">Cascade Arts Collective</a>
+      <nav aria-label="Main">
+        <ul class="nav-links">
+          <li><a href="#our-vision">Our vision</a></li>
+          <li><a href="#support">How it works</a></li>
+          <li><a class="nav-cta" href="#get-involved">Get involved</a></li>
+        </ul>
+      </nav>
     </div>
-    <div class="nav-bar" aria-hidden="true"></div>
   </header>
 
-  <main id="top">
+  <main id="main">
+    <span id="top"></span>
 
-    <section class="hero">
+    <section class="hero" aria-labelledby="hero-title">
       <div class="wrap">
         <p class="eyebrow fade">Let's Fill Our City With Art.</p>
-        <h1 class="hero-title fade">
+        <h1 class="hero-title fade" id="hero-title">
           <span class="c-blue">Cascade</span> <span class="c-gold">Arts</span> <span class="c-pink">Collective</span>
         </h1>
         <p class="hero-lead fade">Join a community of creators and local spaces working together to make local art an everyday experience.</p>
-        <a class="button fade" href="#contact-us">Join our community</a>
+        <div class="hero-actions fade">
+          <a class="button" href="#get-involved">Join our community</a>
+          <a class="text-link" href="#our-vision">See what we're building</a>
+        </div>
       </div>
     </section>
 
-    <section class="split">
+    <section class="split" aria-labelledby="intro-title">
       <div class="wrap split-inner">
-        <figure class="split-photo">
-          <img src="images/cafe-portrait.jpg" width="666" height="1000" loading="lazy"
-               alt="A multi-colored portrait of a woman hanging on a white brick wall in a cafe. There is a woman sitting at a table in front of the painting.">
+        <figure class="split-photo reveal">
+          <picture>
+            <img src="images/cafe-portrait.jpg" width="666" height="1000" loading="lazy" decoding="async"
+                 alt="A multi-colored portrait of a woman hanging on a white brick wall in a cafe. There is a woman sitting at a table in front of the painting.">
+          </picture>
         </figure>
-        <div class="split-text">
+        <div class="split-text reveal">
           <p class="label">Your art deserves to be seen, loved, and lived with</p>
-          <h2>Let's introduce your creations to the people who will love them.</h2>
+          <h2 id="intro-title">Let's introduce your creations to the people who will love them.</h2>
           <p>You know that moment? When someone stands in front of your piece and just gets it? That's who we're looking for.</p>
-          <p>We find the local spots where your future favorite patrons already spend their time - the café where they have their morning coffee, the lobby where they start their day.</p>
+          <p>We find the local spots where your future favorite patrons already spend their time: the café where they have their morning coffee, the lobby where they start their day.</p>
           <p>We help them look up and see something that stops them, something you made that makes them feel that little moment of discovery.</p>
         </div>
       </div>
     </section>
 
-    <section class="split" id="our-vision">
+    <section class="split split-reverse" id="our-vision" aria-labelledby="vision-title">
       <div class="wrap split-inner">
-        <figure class="split-photo">
-          <img src="images/mural.jpg" width="799" height="1000" loading="lazy"
-               alt="A woman joyfully skipping down a road in front of a colorful mural. Her expression and energy matches the vibrancy of the mural in the background.">
+        <figure class="split-photo reveal">
+          <picture>
+            <img src="images/mural.jpg" width="799" height="1000" loading="lazy" decoding="async"
+                 alt="A woman joyfully skipping down a road in front of a colorful mural. Her expression and energy matches the vibrancy of the mural in the background.">
+          </picture>
         </figure>
-        <div class="split-text">
+        <div class="split-text reveal">
           <p class="label">Our vision</p>
-          <h2>We Believe Art Belongs to Everyone.</h2>
+          <h2 id="vision-title">We Believe Art Belongs to Everyone.</h2>
           <p>Cascade Arts Collective is built on a simple idea: what if the local café was your gallery, and your neighborhood was your patron? We're creating a web of connections between makers and spaces, turning our city into a living, breathing canvas that supports its creators.</p>
         </div>
       </div>
     </section>
 
-    <section class="support">
+    <section class="support" id="support" aria-labelledby="support-title">
       <div class="wrap">
-        <p class="label center">How we support each other</p>
+        <p class="label center reveal">How we support each other</p>
+        <h2 class="visually-hidden" id="support-title">How we support each other</h2>
         <div class="support-grid">
-          <article>
+          <article class="card reveal">
+            <span class="card-num" aria-hidden="true">01</span>
             <h3>A Supportive Circle</h3>
             <p>Connect with a dedicated community of local artists. Share ideas, get feedback, and grow together in a supportive environment.</p>
           </article>
-          <article>
+          <article class="card reveal">
+            <span class="card-num" aria-hidden="true">02</span>
             <h3>A Welcoming Space</h3>
             <p>We partner with local businesses who love art as much as we do. They open their doors, providing high-traffic homes for your work where new audiences can discover it every day.</p>
           </article>
-          <article>
+          <article class="card reveal">
+            <span class="card-num" aria-hidden="true">03</span>
             <h3>A Sustainable Practice</h3>
             <p>When a piece finds a new home, it supports your work and reinforces the value of art in our community. We handle all the details, making it simple and rewarding.</p>
           </article>
-          <article>
+          <article class="card reveal">
+            <span class="card-num" aria-hidden="true">04</span>
             <h3>A Fair Deal</h3>
             <p>When your art finds a new home, we believe you should receive the vast majority of the support. A small portion of each sale goes back into the Collective, allowing us to keep growing, finding new spaces, and supporting more artists like you.</p>
           </article>
@@ -96,10 +133,32 @@
       </div>
     </section>
 
-    <section class="celebrate">
+    <section class="celebrate" aria-labelledby="celebrate-title">
       <div class="wrap">
-        <h2>Celebrate Community Together</h2>
-        <p>See your work become part of the community's daily life, connect with art lovers, and be part of a movement that values local creativity.</p>
+        <div class="celebrate-panel reveal">
+          <h2 id="celebrate-title">Celebrate Community Together</h2>
+          <p>See your work become part of the community's daily life, connect with art lovers, and be part of a movement that values local creativity.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="involved" id="get-involved" aria-labelledby="involved-title">
+      <div class="wrap">
+        <p class="label center reveal">Get involved</p>
+        <h2 class="involved-title reveal" id="involved-title">Two ways to join</h2>
+        <div class="involved-grid">
+          <article class="path path-artist reveal">
+            <h3>For artists</h3>
+            <p>Send us a few photos of your work and a little about yourself. We'll get back to you about spaces that could be a good fit.</p>
+            <a class="button" href="mailto:hello@cascadeartscollective.com?subject=Artist%20inquiry&amp;body=Name%3A%0AWebsite%20or%20Instagram%3A%0AMedium%3A%0A%0AA%20little%20about%20my%20work%3A%0A">Email us as an artist</a>
+          </article>
+          <article class="path path-space reveal">
+            <h3>For local businesses</h3>
+            <p>Have a wall that could use some art? Tell us about your space and we'll talk through what hosting local work could look like.</p>
+            <a class="button button-blue" href="mailto:hello@cascadeartscollective.com?subject=Hosting%20art%20at%20my%20business&amp;body=Business%20name%3A%0ANeighborhood%3A%0AAbout%20the%20space%3A%0A">Email us as a business</a>
+          </article>
+        </div>
+        <p class="direct reveal">Or write to us directly at <a href="mailto:hello@cascadeartscollective.com">hello@cascadeartscollective.com</a></p>
       </div>
     </section>
 
@@ -111,12 +170,36 @@
         <p class="footer-brand">Cascade Arts Collective</p>
         <p><a href="mailto:hello@cascadeartscollective.com">hello@cascadeartscollective.com</a></p>
       </div>
+      <ul class="footer-links">
+        <li><a href="#our-vision">Our vision</a></li>
+        <li><a href="#support">How it works</a></li>
+        <li><a href="#get-involved">Get involved</a></li>
+      </ul>
       <p class="footer-copy">&copy; <span id="year">2026</span> Cascade Arts Collective. All rights reserved.</p>
     </div>
   </footer>
 
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Shadow on the sticky nav once the page scrolls
+    var nav = document.getElementById('nav');
+    var onScroll = function () { nav.classList.toggle('scrolled', window.scrollY > 8); };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+
+    // Reveal sections as they come into view
+    var items = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+        });
+      }, { rootMargin: '0px 0px -10% 0px' });
+      items.forEach(function (el) { io.observe(el); });
+    } else {
+      items.forEach(function (el) { el.classList.add('in'); });
+    }
   </script>
 </body>
 </html>

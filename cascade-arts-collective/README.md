@@ -7,6 +7,7 @@ Static rebuild of cascadeartscollective.carrd.co, ready for GitHub Pages.
 - `index.html` – the page
 - `style.css` – all styles
 - `images/dots.svg` – the animated dot pattern behind "Celebrate Community Together"
+- `images/favicon.svg` – browser tab icon
 - `images/` – photos and the share preview image
 - `.nojekyll` – tells GitHub Pages to serve files as-is
 
@@ -18,6 +19,8 @@ Static rebuild of cascadeartscollective.carrd.co, ready for GitHub Pages.
 4. The site will be live at `https://<your-username>.github.io/cascade-arts-collective/` within a minute or two.
 
 ## Custom domain (optional)
+
+When the site moves to its own domain, update the four `localfocusdigital.github.io/demos/cascade-arts-collective/` addresses at the top of `index.html` (canonical, og:url, og:image, and the JSON-LD url) to the new address.
 
 To serve it at `cascadeartscollective.com`:
 
